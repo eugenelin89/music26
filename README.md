@@ -1,33 +1,33 @@
-# Music26 — Dr. Yeh Song Collection
+# Music26 — Dr. Yeh Music Collection
 
-A collection of original AI-assisted lyric drafts and Suno style prompts for Allen Friends and Family Clinic. Each numbered Markdown file contains a song title, the lyrics in their original language, and the corresponding style prompt. The files document the creative drafts from the conversation, not the actual generated audio or verified commercial-use rights.
+Music, lyrics, and artwork for Allen Friends and Family Clinic, featuring Dr. Chi-Hwa Yeh.
 
-## Song catalog
+**14 lyric and prompt drafts · 8 MP3 recordings · 16 unique artworks**
 
-| # | Song | Language | Genre |
-|---|---|---|---|
-| 01 | [You're in Good Hands](songs/01-youre-in-good-hands.md) | English | Acoustic pop |
-| 02 | [Dr. Yeh Has Your Back](songs/02-dr-yeh-has-your-back.md) | English | Arena hard rock |
-| 03 | [Dr. Yeh Runs the Block](songs/03-dr-yeh-runs-the-block.md) | English | West Coast gangsta rap |
-| 04 | [葉醫師罩著你](songs/04-mandarin-gangsta-rap.md) | Mandarin | G-funk rap |
-| 05 | [有葉醫師在](songs/05-mandarin-jazz.md) | Mandarin / English | Lounge jazz |
-| 06 | [葉醫師的健康魔法](songs/06-bollywood-mandarin.md) | Mandarin / English | Bollywood jazz fusion |
-| 07 | [Dr. Yeh — You Got Me](songs/07-mandarin-kpop-jazz-rap.md) | Mandarin / English | K-pop, jazz, rap |
-| 08 | [닥터 예 (Dr. Yeh, Oh Yeah)](songs/08-korean-kpop-jazz-rap.md) | Korean / English | K-pop, jazz, rap |
-| 09 | [¡Viva el Doctor Yeh!](songs/09-spanish-mariachi.md) | Spanish | Mariachi ranchera |
-| 10 | [HEALTH IS F**KING WEALTH](songs/10-health-is-wealth-explicit.md) | English | Experimental hip-hop (explicit) |
-| 11 | [有健康才有明天](songs/11-taiwanese-blues-rock.md) | Mandarin / Taiwanese Hokkien | Blues rock |
-| 12 | [Have a Healthy Little Christmas](songs/12-english-christmas-swing.md) | English | Christmas jazz swing |
-| 13 | [メリークリスマス、葉醫師！](songs/13-japanese-anime-christmas.md) | Japanese / English | Retro children's anime Christmas |
-| 14 | [ドクター・イェーのクリスマス](songs/14-japanese-magical-christmas.md) | Japanese / English | Playful retro anime Christmas |
+## Explore the collection
 
-## How to use
+| What you want | Where to go |
+| --- | --- |
+| Listen to or download a recording | [MP3 recording catalog](mp3/README.md) |
+| Read lyrics or reuse a Suno style prompt | [Song catalog](songs/README.md) |
+| Browse posters and illustrations | [Artwork gallery](artwork/README.md) |
+| Add a song, recording, or image | [Organization guide](docs/organization.md) |
 
-1. Visit [Suno Create](https://suno.com/create).
-2. Select Custom mode.
-3. Copy the song's Lyrics text block into the Lyrics field.
-4. Copy the Suno style prompt text block into the Styles field.
-5. Set the title and generate.
+The lyric drafts span English, Mandarin, Taiwanese Hokkien, Korean, Spanish, and Japanese, with styles ranging from acoustic pop and jazz to rock, rap, mariachi, and Christmas music. The recordings also include a Hindi-titled track.
 
-The prompts describe desired musical characteristics; generated results can vary. Some lyrics contain profanity or fictional dialogue and are not intended as verified clinical claims. Review any songs before public or commercial release. Check Suno's applicable licensing terms separately.
+Recording titles sometimes differ from the lyric draft titles. The MP3 catalog identifies title matches and possible related drafts; recording-to-draft matches still need a listening check. Artwork is grouped by theme so you can browse it independently of the songs.
 
+## Folder guide
+
+| Folder | Contents |
+| --- | --- |
+| [songs/](songs/) | Numbered lyric drafts, generation prompts, and any existing translations or archive notes |
+| [mp3/](mp3/) | Recordings with short, consistent filenames and an index of their original titles |
+| [artwork/](artwork/) | Original PNGs grouped into Christmas, neon/K-pop, rock, mariachi, Bollywood, and romance/manga |
+| [docs/](docs/organization.md) | Naming conventions, steps for adding material, and the original-to-current file map |
+
+## About the archive
+
+The lyrics and Suno prompts document AI-assisted creative drafts. The song catalog retains the existing content and archive notes alongside those drafts.
+
+For original media filenames and the exact duplicate consolidated during organization, see the [file map](docs/file-map.csv). The [organization guide](docs/organization.md) explains how to keep this collection tidy as it grows.
